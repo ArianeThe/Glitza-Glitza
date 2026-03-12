@@ -717,7 +717,3 @@ This project is part of the Glitza Glitza brand portfolio.
 - [ ] PWA capabilities
 - [ ] E-commerce integration
 
----
-
-
-

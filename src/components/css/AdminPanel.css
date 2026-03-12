@@ -1,0 +1,498 @@
+.admin-toggle {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary-pink), var(--color-primary-purple));
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-xl);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 999;
+}
+
+.admin-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 32px rgba(255, 182, 193, 0.4);
+}
+
+/* Modal Overlay */
+.admin-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Panel */
+.admin-panel {
+    background: #1a1a1a;
+    border: 1px solid rgba(255, 182, 193, 0.3);
+    border-radius: var(--radius-xl);
+    max-width: 600px;
+    width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Header */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 182, 193, 0.2);
+    position: sticky;
+    top: 0;
+    background: #1a1a1a;
+}
+
+.admin-header h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.admin-close {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
+}
+
+.admin-close:hover {
+    color: var(--color-primary-pink);
+}
+
+/* Login Form */
+.admin-login {
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 250px;
+}
+
+.admin-login form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.admin-login input {
+    padding: 12px 15px;
+    border: 1px solid rgba(255, 182, 193, 0.3);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.admin-login input:focus {
+    outline: none;
+    border-color: var(--color-primary-pink);
+    box-shadow: 0 0 0 2px rgba(255, 182, 193, 0.1);
+}
+
+.admin-login input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.admin-login button {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, var(--color-primary-pink), var(--color-primary-purple));
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-lg);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-login button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(255, 182, 193, 0.3);
+}
+
+/* Content */
+.admin-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.admin-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-section h4 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255, 182, 193, 0.2);
+    padding-bottom: 10px;
+}
+
+/* Form Inputs */
+.admin-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-section input {
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 182, 193, 0.3);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+}
+
+.admin-section input:focus {
+    outline: none;
+    border-color: var(--color-primary-pink);
+    box-shadow: 0 0 0 2px rgba(255, 182, 193, 0.1);
+}
+
+.admin-section input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* File Upload Zone */
+.upload-zone {
+    position: relative;
+    border: 2px dashed rgba(255, 182, 193, 0.4);
+    border-radius: var(--radius-lg);
+    padding: 30px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background: rgba(255, 182, 193, 0.02);
+}
+
+.upload-zone:hover {
+    border-color: rgba(255, 182, 193, 0.6);
+    background: rgba(255, 182, 193, 0.05);
+}
+
+.file-input {
+    display: none;
+}
+
+.upload-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.upload-icon {
+    font-size: 2rem;
+    display: block;
+}
+
+.upload-text {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.upload-hint {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+}
+
+.upload-progress {
+    margin-top: 10px;
+    color: var(--color-primary-pink);
+    font-size: 0.9rem;
+    margin: 10px 0 0 0;
+}
+
+.admin-section button {
+    padding: 10px 15px;
+    background: linear-gradient(135deg, var(--color-primary-pink), var(--color-primary-purple));
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-lg);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 182, 193, 0.3);
+}
+
+/* Images List */
+.images-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.image-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 182, 193, 0.2);
+    border-radius: var(--radius-lg);
+    padding: 15px;
+}
+
+/* Image Display */
+.image-display {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.image-preview {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid rgba(255, 182, 193, 0.2);
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.image-url {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.85rem;
+    word-break: break-all;
+    font-family: monospace;
+}
+
+.image-alt {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+}
+
+.image-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.btn-edit,
+.btn-delete {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-edit {
+    background: rgba(100, 200, 255, 0.4);
+    color: #64c8ff;
+}
+
+.btn-edit:hover {
+    background: rgba(100, 200, 255, 0.6);
+}
+
+.btn-delete {
+    background: rgba(255, 100, 100, 0.4);
+    color: #ff6464;
+}
+
+.btn-delete:hover {
+    background: rgba(255, 100, 100, 0.6);
+}
+
+/* Image Edit */
+.image-edit {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image-edit input {
+    padding: 8px 10px;
+    border: 1px solid rgba(255, 182, 193, 0.4);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.image-edit input:focus {
+    outline: none;
+    border-color: var(--color-primary-pink);
+}
+
+.image-edit button {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+}
+
+.btn-cancel {
+    background: rgba(100, 100, 100, 0.4) !important;
+    color: #ffffff !important;
+}
+
+.btn-cancel:hover {
+    background: rgba(100, 100, 100, 0.6) !important;
+}
+
+/* Reset & Logout Buttons */
+.btn-reset,
+.btn-logout {
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--radius-lg);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-reset {
+    background: rgba(255, 150, 100, 0.3);
+    color: #ff9664;
+    border: 1px solid rgba(255, 150, 100, 0.4);
+}
+
+.btn-reset:hover {
+    background: rgba(255, 150, 100, 0.5);
+    border-color: rgba(255, 150, 100, 0.6);
+}
+
+.btn-logout {
+    background: linear-gradient(135deg, var(--color-primary-pink), var(--color-primary-purple));
+    color: #ffffff;
+    width: 100%;
+}
+
+.btn-logout:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(255, 182, 193, 0.3);
+}
+
+/* Scrollbar Styling */
+.admin-panel::-webkit-scrollbar,
+.images-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.admin-panel::-webkit-scrollbar-track,
+.images-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.admin-panel::-webkit-scrollbar-thumb,
+.images-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 182, 193, 0.3);
+    border-radius: 3px;
+}
+
+.admin-panel::-webkit-scrollbar-thumb:hover,
+.images-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 182, 193, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-toggle {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    .admin-panel {
+        width: 95%;
+        max-height: 90vh;
+    }
+
+    .admin-header {
+        padding: 15px;
+    }
+
+    .admin-content {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .image-display {
+        flex-wrap: wrap;
+    }
+
+    .image-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

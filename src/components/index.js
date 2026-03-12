@@ -1,0 +1,9 @@
+export { default as Header } from './jsx/Header';
+export { default as Introduction } from './jsx/Introduction';
+export { default as IconFeatures } from './jsx/IconFeatures';
+export { default as CentralSlogan } from './jsx/CentralSlogan';
+export { default as Manifesto } from './jsx/Manifesto';
+export { default as ProductShowcase } from './jsx/ProductShowcase';
+export { default as WhereToFind } from './jsx/WhereToFind';
+export { default as Footer } from './jsx/Footer';
+export { default as AdminPanel } from './jsx/AdminPanel';

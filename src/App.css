@@ -1,0 +1,46 @@
+.app {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gradient-rainbow);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gradient-sunset);
+}
+
+/* Selection color */
+::selection {
+  background: var(--color-primary-pink);
+  color: var(--color-white);
+}
+
+::-moz-selection {
+  background: var(--color-primary-pink);
+  color: var(--color-white);
+}

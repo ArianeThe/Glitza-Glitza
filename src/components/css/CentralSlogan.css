@@ -1,0 +1,118 @@
+.central-slogan {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,
+            #ff6b9d 0%,
+            #ff8db8 25%,
+            #ffffff 50%,
+            #a6d4ff 75%,
+            #4d94ff 100%);
+    overflow: hidden;
+}
+
+.slogan-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.slogan-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+}
+
+.slogan-circle-1 {
+    width: 400px;
+    height: 400px;
+    top: -100px;
+    left: -100px;
+    animation: float 6s ease-in-out infinite;
+}
+
+.slogan-circle-2 {
+    width: 300px;
+    height: 300px;
+    bottom: -50px;
+    right: -50px;
+    animation: float 8s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+.slogan-circle-3 {
+    width: 200px;
+    height: 200px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulse 4s ease-in-out infinite;
+}
+
+.slogan-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: var(--spacing-xl);
+}
+
+.slogan-text {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--color-white);
+    margin-bottom: var(--spacing-md);
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+    animation: slideInUp 0.8s ease-out;
+}
+
+.slogan-text .gradient-text {
+    background: linear-gradient(135deg,
+            #ff1493 0%,
+            #ff69b4 25%,
+            #4d94ff 50%,
+            #1e90ff 75%,
+            #0066cc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% 200%;
+    animation: shimmer 3s linear infinite;
+    display: inline-block;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 8px rgba(0, 0, 0, 0.3));
+}
+
+.slogan-subtitle {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    color: var(--color-black);
+    font-weight: 300;
+    opacity: 0.9;
+    animation: slideInUp 0.8s ease-out 0.2s backwards;
+}
+
+@media (max-width: 768px) {
+    .central-slogan {
+        min-height: 50vh;
+    }
+
+    .slogan-circle-1 {
+        width: 250px;
+        height: 250px;
+    }
+
+    .slogan-circle-2 {
+        width: 200px;
+        height: 200px;
+    }
+
+    .slogan-circle-3 {
+        width: 150px;
+        height: 150px;
+    }
+}

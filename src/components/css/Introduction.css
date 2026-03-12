@@ -1,0 +1,58 @@
+.introduction {
+    background: #000000;
+    position: relative;
+    overflow: hidden;
+}
+
+.introduction::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 200%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent 0%,
+            rgba(255, 182, 193, 0.1) 25%,
+            rgba(221, 160, 221, 0.1) 50%,
+            rgba(173, 216, 230, 0.1) 75%,
+            transparent 100%);
+    animation: shimmer 8s linear infinite;
+}
+
+.introduction-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.introduction-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: var(--spacing-lg);
+    font-weight: 800;
+}
+
+.introduction-text {
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    color: #ffffff;
+    margin-bottom: var(--spacing-md);
+    opacity: 0;
+    animation: slideInUp 0.8s ease-out forwards;
+}
+
+.introduction-text:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.introduction-text:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@media (max-width: 768px) {
+    .introduction-text {
+        font-size: var(--font-size-base);
+    }
+}

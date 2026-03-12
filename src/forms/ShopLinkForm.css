@@ -1,0 +1,127 @@
+/* Shop Link Form Styles */
+.shop-link-form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.shop-link-form .form-group {
+    margin-bottom: 15px;
+}
+
+.shop-link-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.shop-link-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.shop-link-form input:focus {
+    outline: none;
+    border-color: rgba(255, 165, 0, 0.7);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 8px rgba(255, 165, 0, 0.3);
+}
+
+.shop-link-form input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.shop-link-form .form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.shop-link-form .form-actions button {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.shop-link-form .btn-save {
+    background: linear-gradient(135deg, #ffa500, #ff8c00);
+    color: #ffffff;
+}
+
+.shop-link-form .btn-save:hover {
+    background: linear-gradient(135deg, #ff8c00, #ff7700);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 165, 0, 0.4);
+}
+
+.shop-link-form .btn-save:active {
+    transform: translateY(0);
+}
+
+.shop-link-form .btn-cancel {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.shop-link-form .btn-cancel:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Shop Link Display Styles */
+.shop-link-display {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #ffa500;
+}
+
+.shop-link-display p {
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.shop-link-display strong {
+    color: #ffa500;
+}
+
+.shop-link-display .btn-edit {
+    margin-top: 12px;
+    padding: 10px 15px;
+    background: rgba(255, 165, 0, 0.2);
+    color: #ffa500;
+    border: 1px solid #ffa500;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.shop-link-display .btn-edit:hover {
+    background: #ffa500;
+    color: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 165, 0, 0.4);
+}
+
+.shop-link-display .btn-edit:active {
+    transform: translateY(0);
+}

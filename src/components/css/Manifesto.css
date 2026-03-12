@@ -1,0 +1,136 @@
+.manifesto {
+    background: #000000;
+    position: relative;
+}
+
+.manifesto-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.manifesto-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+    font-weight: 800;
+}
+
+.manifesto-text {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.manifesto-paragraph {
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    color: #ffffff;
+    margin-bottom: var(--spacing-lg);
+    padding-left: var(--spacing-md);
+    border-left: 4px solid transparent;
+    border-image: var(--gradient-rainbow) 1;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.manifesto-paragraph:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.manifesto-paragraph:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.manifesto-paragraph:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+.manifesto-paragraph strong {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: var(--font-size-xl);
+    display: block;
+    margin-bottom: var(--spacing-xs);
+}
+
+.manifesto-values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-2xl);
+}
+
+.value-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-lg);
+    background: #1a1a1a;
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-base);
+    opacity: 0;
+    animation: slideInUp 0.6s ease-out forwards;
+}
+
+.value-item:nth-child(1) {
+    animation-delay: 0.7s;
+}
+
+.value-item:nth-child(2) {
+    animation-delay: 0.8s;
+}
+
+.value-item:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+.value-item:nth-child(4) {
+    animation-delay: 1s;
+}
+
+.value-item:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-md);
+}
+
+.value-emoji {
+    font-size: 3rem;
+    transition: transform var(--transition-base);
+}
+
+.value-item:hover .value-emoji {
+    transform: scale(1.2) rotate(10deg);
+}
+
+.value-text {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .manifesto-paragraph {
+        font-size: var(--font-size-base);
+        padding-left: var(--spacing-sm);
+    }
+
+    .manifesto-paragraph strong {
+        font-size: var(--font-size-lg);
+    }
+
+    .manifesto-values {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .value-item {
+        padding: var(--spacing-md);
+    }
+
+    .value-emoji {
+        font-size: 2rem;
+    }
+
+    .value-text {
+        font-size: var(--font-size-base);
+    }
+}
